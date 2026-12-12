@@ -1,0 +1,54 @@
+{
+  "base": {
+    "loss": 1,
+    "win": 3,
+    "multiplier": 4,
+    "cascade": 27,
+    "large": 119,
+    "feature": 119,
+    "retrigger": 4209,
+    "cap": 100000,
+    "conditionalTrigger": 100001
+  },
+  "bonus": {
+    "win": 1,
+    "feature": 1,
+    "retrigger": 3,
+    "loss": 510,
+    "cap": 100000
+  },
+  "aurora": {
+    "win": 1,
+    "feature": 1,
+    "retrigger": 3,
+    "loss": 50153,
+    "cap": 100000
+  },
+  "flurry": {
+    "win": 1,
+    "feature": 1,
+    "loss": 3,
+    "retrigger": 33,
+    "large": 9453,
+    "cap": 100000
+  },
+  "comet": {
+    "win": 1,
+    "feature": 1,
+    "retrigger": 2,
+    "loss": 623,
+    "large": 3970,
+    "cap": 100000
+  },
+  "ante": {
+    "loss": 1,
+    "win": 2,
+    "multiplier": 4,
+    "cascade": 24,
+    "large": 119,
+    "feature": 119,
+    "retrigger": 4209,
+    "cap": 100000,
+    "conditionalTrigger": 100001
+  }
+}

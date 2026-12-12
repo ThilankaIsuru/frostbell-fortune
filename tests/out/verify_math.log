@@ -1,0 +1,8 @@
+base {"books": 120000, "rtp": "96.1999999795%", "naturalSha256": "5dc7de3233f24653e8cd4dff83c6fc288bb991457054b946c98c86e147b3434f", "conditionalBooks": 20000}
+bonus {"books": 100000, "rtp": "96.2000000001%", "naturalSha256": "5db84d83e049de8cad6b8d2c74a29b57563a9d79210d8f4bc465ac35d83e61f2", "conditionalBooks": 0}
+aurora {"books": 100000, "rtp": "96.1999999997%", "naturalSha256": "debac78d7eb12e51704decd193e03893b1540c34c9d87fae5d77a916ee7a867e", "conditionalBooks": 0}
+flurry {"books": 100000, "rtp": "96.1999999999%", "naturalSha256": "dcea5b94eeaadb21ca34893a76847a304d994859b0d6bf7aa0770dfcc87a46f7", "conditionalBooks": 0}
+comet {"books": 100000, "rtp": "96.2000000001%", "naturalSha256": "682723ebe3b44565dfe043a7c72f3cbe15c7c235db947dda5d69a913a804bd65", "conditionalBooks": 0}
+ante {"books": 120000, "rtp": "96.2000000004%", "naturalSha256": "5dc7de3233f24653e8cd4dff83c6fc288bb991457054b946c98c86e147b3434f", "conditionalBooks": 20000}
+Verified entry ratio 5.00000000004447
+ALL MATH CHECKS PASSED

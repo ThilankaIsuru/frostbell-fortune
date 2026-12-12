@@ -1,0 +1,26 @@
+[
+ {
+  "name": "virtual wallet: balance = start − bet + payout over 8 rounds, single round in flight",
+  "ok": true
+ },
+ {
+  "name": "refresh mid-round resumes the pending round and settles it once",
+  "ok": true
+ },
+ {
+  "name": "demo route plays scripted rounds and leaves the balance unchanged",
+  "ok": true
+ },
+ {
+  "name": "feature buy debits 125× and settles the feature",
+  "ok": true
+ },
+ {
+  "name": "reduced motion: rounds complete with instant boards",
+  "ok": true
+ },
+ {
+  "name": "multiplier demo collects two ornaments and returns to idle without a debit",
+  "ok": true
+ }
+]

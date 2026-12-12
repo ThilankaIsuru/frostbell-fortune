@@ -1,0 +1,26 @@
+brand
+highlight
+flight
+factor
+amount
+settled
+settled-shop
+portrait
+portrait-shop
+{
+  busy: false,
+  balance: 10000000000,
+  bet: 1000000,
+  levels: [
+      100000,    200000,
+      400000,   1000000,
+     2000000,   4000000,
+    10000000,  20000000,
+    50000000, 100000000
+  ],
+  kind: 'practice',
+  turbo: false,
+  auto: false,
+  layout: 'portrait',
+  win: '3.80 FUN'
+}

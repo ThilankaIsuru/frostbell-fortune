@@ -1,0 +1,3 @@
+PASS Ante activation is free, explicit, correctly priced and reversible
+PASS Ante replay has the correct cost without wallet calls
+2/2 passed

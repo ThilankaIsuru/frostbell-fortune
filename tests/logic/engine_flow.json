@@ -1,0 +1,92 @@
+[
+ {
+  "name": "authenticate, bet levels and balance come from the RGS",
+  "ok": true,
+  "ms": 7352
+ },
+ {
+  "name": "click/Space spam: one debit per round, never a play while a round is open, one settlement per win",
+  "ok": true,
+  "ms": 73166
+ },
+ {
+  "name": "turbo + autoplay: confirmed start, stop after current round, no overlap",
+  "ok": true,
+  "ms": 24057
+ },
+ {
+  "name": "refresh during a winning round resumes it and settles once (no second debit)",
+  "ok": true,
+  "ms": 55130
+ },
+ {
+  "name": "end-round network failure is retried and credited exactly once",
+  "ok": true,
+  "ms": 12811
+ },
+ {
+  "name": "feature buy asks for confirmation with the real cost and uses the RGS mode name",
+  "ok": true,
+  "ms": 12899
+ },
+ {
+  "name": "jurisdiction flags hide turbo/autoplay/buy and show RTP, net position, session timer",
+  "ok": true,
+  "ms": 8970
+ },
+ {
+  "name": "spacebar and slam-stop flags are honoured",
+  "ok": true,
+  "ms": 10396
+ },
+ {
+  "name": "insufficient balance shows a message and sends no play",
+  "ok": true,
+  "ms": 11385
+ },
+ {
+  "name": "invalid rgs_url shows a connection error",
+  "ok": true,
+  "ms": 10554
+ },
+ {
+  "name": "replay: no session, no wallet calls, shows cost and payout, plays and can play again",
+  "ok": true,
+  "ms": 16250
+ },
+ {
+  "name": "replay of a bought feature and of a missing event",
+  "ok": true,
+  "ms": 14101
+ },
+ {
+  "name": "social mode: no restricted phrases in any player-facing text, SC shown after amounts",
+  "ok": true,
+  "ms": 14714
+ },
+ {
+  "name": "currency display: JPY no decimals, BTC 6 decimals after amount",
+  "ok": true,
+  "ms": 12983
+ },
+ {
+  "name": "minimum round duration is enforced between rounds",
+  "ok": true,
+  "ms": 11953
+ },
+ {
+  "name": "layouts: desktop, portrait phone, landscape phone and popouts fit without scrolling",
+  "ok": true,
+  "ms": 29152
+ },
+ {
+  "name": "extra: two-ornament collection, no practice menu, one settlement",
+  "ok": true,
+  "ms": 9946
+ },
+ {
+  "name": "extra: corrupted multiplier event blocks further plays",
+  "ok": true,
+  "ms": 6720
+ }
+]

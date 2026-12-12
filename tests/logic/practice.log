@@ -1,0 +1,7 @@
+PASS virtual wallet: balance = start − bet + payout over 8 rounds, single round in flight
+PASS refresh mid-round resumes the pending round and settles it once
+PASS demo route plays scripted rounds and leaves the balance unchanged
+PASS feature buy debits 125× and settles the feature
+PASS reduced motion: rounds complete with instant boards
+PASS multiplier demo collects two ornaments and returns to idle without a debit
+6/6 passed

@@ -1,0 +1,19 @@
+PASS authenticate, bet levels and balance come from the RGS
+PASS click/Space spam: one debit per round, never a play while a round is open, one settlement per win
+PASS turbo + autoplay: confirmed start, stop after current round, no overlap
+PASS refresh during a winning round resumes it and settles once (no second debit)
+PASS end-round network failure is retried and credited exactly once
+PASS feature buy asks for confirmation with the real cost and uses the RGS mode name
+PASS jurisdiction flags hide turbo/autoplay/buy and show RTP, net position, session timer
+PASS spacebar and slam-stop flags are honoured
+PASS insufficient balance shows a message and sends no play
+PASS invalid rgs_url shows a connection error
+PASS replay: no session, no wallet calls, shows cost and payout, plays and can play again
+PASS replay of a bought feature and of a missing event
+PASS social mode: no restricted phrases in any player-facing text, SC shown after amounts
+PASS currency display: JPY no decimals, BTC 6 decimals after amount
+PASS minimum round duration is enforced between rounds
+PASS layouts: desktop, portrait phone, landscape phone and popouts fit without scrolling
+PASS extra: two-ornament collection, no practice menu, one settlement
+PASS extra: corrupted multiplier event blocks further plays
+18/18 passed
