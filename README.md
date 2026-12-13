@@ -2,6 +2,27 @@
 
 **[Play Frostbell Fortune in Engine Studio](https://studio.engine.io/share/light/frostbell-fortune/4/6)**
 
+![Frostbell Fortune’s six reels, Christmas village and bell-ringing bear](tests/out/settled.jpg)
+
+## Gameplay
+
+| Winning symbols | Multiplier collection |
+| :---: | :---: |
+| [![Matching gifts light up before the cascade](tests/out/highlight.jpg)](tests/out/highlight.jpg) | [![A ×2 ornament doubles a 1.90 FUN win](tests/out/factor.jpg)](tests/out/factor.jpg) |
+
+| 5× Bonus Chance active | Bonus modes |
+| :---: | :---: |
+| [![The game board with the ante bet enabled](tests/out/ante-active.jpg)](tests/out/ante-active.jpg) | [![The ante option and four free spin packages](tests/out/ante-shop.jpg)](tests/out/ante-shop.jpg) |
+
+<details>
+<summary>Mobile gameplay</summary>
+
+<p align="center">
+  <a href="tests/out/portrait.jpg"><img src="tests/out/portrait.jpg" width="280" alt="Reels and controls in portrait orientation"></a>
+</p>
+
+</details>
+
 ## Version 5.4 — Buy Bonus layout
 
 If both v5.3 folders are already installed, replace only the frontend. For earlier builds or a new installation, use both folders from this package. The 13 math files match v5.3. The menu reserves space for the balance and bet controls. Only the offers scroll on small screens.
