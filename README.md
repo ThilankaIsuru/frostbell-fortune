@@ -1,5 +1,7 @@
 # Frostbell Fortune — Stake Engine slot (v5.4)
 
+**[Play Frostbell Fortune in Engine Studio](https://studio.engine.io/share/light/frostbell-fortune/4/6)**
+
 ## Version 5.4 — Buy Bonus layout
 
 If both v5.3 folders are already installed, replace only the frontend. For earlier builds or a new installation, use both folders from this package. The 13 math files match v5.3. The menu reserves space for the balance and bet controls. Only the offers scroll on small screens.
